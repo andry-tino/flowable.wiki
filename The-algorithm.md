@@ -23,7 +23,26 @@ In order to calculate the position of each block, the following operations are p
 ---
 
 ### Building the tree
-sdsd
+From the flow list, a tree is generated. An important assumption is considered: **A unique root must be present**. If the root is not found and more trees are detected, the algorithm will fail (or just consider the first tree).
+
+For instance, the following flows:
+
+```
+a -> b
+a => c
+b => d
+```
+
+Will generate this tree:
+
+```
+a
+├── b
+│   ├── d
+├── c
+```
+
+The order in which children will appear is the same as the one in the list.
 
 ### Decorating the tree
 asas
