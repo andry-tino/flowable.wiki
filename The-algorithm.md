@@ -64,7 +64,12 @@ a
 #### Directional trees
 Actually, the procedure of decorating the tree, generates up to 4 different directional trees. The procedure for generating the d-trees is the following:
 
-1. From the original decorated tree
+1. The original decorated tree is taken as input.
+2. One direction among `d`, `u`, `l` and `r` is provided as input too.
+3. The tree is traversed entirely (no specific approach required).
+4. For each node, all children are considered.
+5. One child is emitted in the output tree only if the relationship with the current node (parent) is decorated with the desired direction, otherwise the node is not added.
+6. Non-added nodes are still considered for traversal, but one level will be skipped.
 
 In our example, one tree for `d` connections:
 
@@ -80,6 +85,8 @@ a
 ├── d
 ├── c
 ```
+
+In the last example, it is possible to see how the level for node `b` is skipped and `d` is added as a child of `a`: `b`'s parent.
 
 ### Calculating positions
 fgfg
