@@ -27,4 +27,9 @@ When rendered, the ID in the title, if present, is stripped, so the block title 
 IDs are important in order to define flows between blocks.
 
 ## Creating flows
-sfgd
+There are 4 different directional flows which can be specified when connecting two blocks `a` and `b`:
+
+- **Down** By using syntax `a -> b`, block `b` will be rendered below block `a`.
+- **Top** By using syntax `a <- b`, block `b` will be rendered above block `a`.
+- **Left** By using syntax `a => b`, block `b` will be rendered on the left of block `a`.
+- **Right** By using syntax `a <= b`, block `b` will be rendered on the right of block `a`.
