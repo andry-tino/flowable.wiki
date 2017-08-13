@@ -1,1 +1,1 @@
-This page
+This page explains the algorithm being used to generate the layout.
