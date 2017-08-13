@@ -89,4 +89,9 @@ a
 In the last example, it is possible to see how the level for node `b` is skipped and `d` is added as a child of `a`: `b`'s parent.
 
 ### Calculating positions
-fgfg
+In order to calculate all positions, all d-trees must be considered.
+
+- D-trees for `l` and `r` will evaluate `width` values.
+- D-trees for `u` and `d` will evaluate `height` values.
+
+Each directional tree is traversed from left to right and depth-first.
