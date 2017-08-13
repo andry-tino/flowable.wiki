@@ -45,7 +45,9 @@ a
 The order in which children will appear is the same as the one in the list.
 
 ### Decorating the tree
-asas
+It is necessary to decorate each arc with an information indicating the type of flow:
+
+- `j`
 
 ### Calculating positions
 fgfg
