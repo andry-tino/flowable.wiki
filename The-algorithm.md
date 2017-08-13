@@ -61,5 +61,25 @@ a
 ├─<l>─ c
 ```
 
+#### Directional trees
+Actually, the procedure of decorating the tree, generates up to 4 different directional trees. The procedure for generating the d-trees is the following:
+
+1. From the original decorated tree
+
+In our example, one tree for `d` connections:
+
+```
+a
+├── b
+```
+
+And one for `l` connections are generated:
+
+```
+a
+├── d
+├── c
+```
+
 ### Calculating positions
 fgfg
