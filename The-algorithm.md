@@ -47,7 +47,19 @@ The order in which children will appear is the same as the one in the list.
 ### Decorating the tree
 It is necessary to decorate each arc with an information indicating the type of flow:
 
-- `j`
+- `d = down`
+- `u = up`
+- `l = left`
+- `r = right`
+
+In the previous example, the tree becomes:
+
+```
+a
+├─<d>─ b
+│   ├─<l>─ d
+├─<l>─ c
+```
 
 ### Calculating positions
 fgfg
