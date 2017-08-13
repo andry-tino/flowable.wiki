@@ -12,11 +12,13 @@ This is the content of the block. The ID of the block is: "this-is-a-block".
 ```
 
 **Fast IDs**
-It is possible to define IDs for each block by using the following notation in the title of the block:
+It is possible to define IDs for each block by using the `::` token in the title of the block:
 
 ```markdown
-# a:This is a block
+# a::This is a block
 This is the content of the block. The ID of the block is either: "this-is-a-block" or "a".
+
+When rendered, the ID in the title, if present, is stripped, so the block title will be: "This is a block".
 ```
 
 IDs are important in order to define flows between blocks.
