@@ -94,4 +94,8 @@ In order to calculate all positions, all d-trees must be considered.
 - D-trees for `l` and `r` will evaluate `width` values.
 - D-trees for `u` and `d` will evaluate `height` values.
 
-Each directional tree is traversed from left to right and depth-first.
+Each directional tree is traversed from left to right and depth-first. The procedure will be illustrated for `l` and `r` d-trees, but it can be extended to the other type by replacing `width` values to `height` values.
+
+1. Starting from the root of the d-tree.
+2. The current node `c` is decorated with `x_i = c.width`.
+3. Every child, as the traversal proceeds, `c_k` will calculate: `x_(i+1) = x_i + c_k.width`.
