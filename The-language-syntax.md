@@ -16,7 +16,10 @@ It is possible to define IDs for each block by using the `::` token in the title
 
 ```markdown
 # a::This is a block
-This is the content of the block. The ID of the block is either: "this-is-a-block" or "a".
+This is the content of the block. The ID of the block is either:
+
+- The original title: "this-is-a-block"
+- The shortcut: "a"
 
 When rendered, the ID in the title, if present, is stripped, so the block title will be: "This is a block".
 ```
