@@ -12,3 +12,21 @@ The rendering assumptions are:
 
 ## Layout generation
 Generating the layout consists of finding, for each block, the values of its absolute coordinates on page: (CSS) `top` and `left`.
+
+### Algorithm
+In order to calculate the position of each block, the following operations are performed in order:
+
+1. The _flow tree_ is built.
+2. The _flow tree_ is decorated.
+3. The position calculation is performed by traversing the tree using a depth-first + left-to-right traversal strategy.
+
+---
+
+### Building the tree
+sdsd
+
+### Decorating the tree
+asas
+
+### Calculating positions
+fgfg
